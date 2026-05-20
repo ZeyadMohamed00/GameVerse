@@ -1,0 +1,349 @@
+# 🎮 games.html
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameVerse - Games</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="container nav-container">
+
+            <h1 class="logo">
+                Game<span>Verse</span>
+            </h1>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="games.html" class="active-link">Games</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="Tournaments.html">Tournaments</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-icons">
+
+                <i class="fa-solid fa-moon" id="theme-btn"></i>
+
+                <i class="fa-solid fa-bars" id="menu-btn"></i>
+
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="games-hero">
+
+        <div class="container">
+
+            <div class="games-hero-content">
+
+                <h1>Explore Amazing Games</h1>
+
+                <p>
+                    Browse the best action, racing, horror,
+                    RPG, and multiplayer games.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FILTERS ================= -->
+
+    <section class="filters-section">
+
+        <div class="container">
+
+            <div class="filters-container">
+
+                <input type="text"
+                    id="search-input"
+                    placeholder="Search Games...">
+
+                <div class="filter-buttons">
+
+                    <button class="filter-btn active" data-filter="all">
+                        All
+                    </button>
+
+                    <button class="filter-btn" data-filter="action">
+                        Action
+                    </button>
+
+                    <button class="filter-btn" data-filter="racing">
+                        Racing
+                    </button>
+
+                    <button class="filter-btn" data-filter="fps">
+                        FPS
+                    </button>
+
+                    <button class="filter-btn" data-filter="horror">
+                        Horror
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= GAMES ================= -->
+
+    <section class="games-page">
+
+        <div class="container">
+
+            <div class="games-grid">
+
+                <!-- GAME 1 -->
+
+                <div class="game-card"
+                    data-name="cyber legends"
+                    data-category="action">
+
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071&auto=format&fit=crop">
+
+                    <div class="game-info">
+
+                        <h3>Cyber Legends</h3>
+
+                        <p>Action RPG</p>
+
+                        <div class="game-bottom">
+
+                            <span class="price">$59</span>
+
+                            <div class="rating">⭐ 4.9</div>
+
+                        </div>
+
+                        <div class="favorite-icon">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+
+                        <button class="add-cart-btn">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- GAME 2 -->
+
+                <div class="game-card"
+                    data-name="war zone x"
+                    data-category="fps">
+
+                    <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?q=80&w=2070&auto=format&fit=crop">
+
+                    <div class="game-info">
+
+                        <h3>War Zone X</h3>
+
+                        <p>FPS Shooter</p>
+
+                        <div class="game-bottom">
+
+                            <span class="price">$45</span>
+
+                            <div class="rating">⭐ 4.8</div>
+
+                        </div>
+
+                        <div class="favorite-icon">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+
+                        <button class="add-cart-btn">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- GAME 3 -->
+
+                <div class="game-card"
+                    data-name="speed hunters"
+                    data-category="racing">
+
+                    <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?q=80&w=1974&auto=format&fit=crop">
+
+                    <div class="game-info">
+
+                        <h3>Speed Hunters</h3>
+
+                        <p>Racing</p>
+
+                        <div class="game-bottom">
+
+                            <span class="price">$39</span>
+
+                            <div class="rating">⭐ 4.7</div>
+
+                        </div>
+
+                        <div class="favorite-icon">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+
+                        <button class="add-cart-btn">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- GAME 4 -->
+
+                <div class="game-card"
+                    data-name="dark escape"
+                    data-category="horror">
+
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=2070&auto=format&fit=crop">
+
+                    <div class="game-info">
+
+                        <h3>Dark Escape</h3>
+
+                        <p>Horror Survival</p>
+
+                        <div class="game-bottom">
+
+                            <span class="price">$49</span>
+
+                            <div class="rating">⭐ 4.6</div>
+
+                        </div>
+
+                        <div class="favorite-icon">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+
+                        <button class="add-cart-btn">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- GAME 5 -->
+
+                <div class="game-card"
+                    data-name="battle kings"
+                    data-category="action">
+
+                    <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?q=80&w=2070&auto=format&fit=crop">
+
+                    <div class="game-info">
+
+                        <h3>Battle Kings</h3>
+
+                        <p>Action Adventure</p>
+
+                        <div class="game-bottom">
+
+                            <span class="price">$69</span>
+
+                            <div class="rating">⭐ 5.0</div>
+
+                        </div>
+
+                        <div class="favorite-icon">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+
+                        <button class="add-cart-btn">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- GAME 6 -->
+
+                <div class="game-card"
+                    data-name="sniper elite"
+                    data-category="fps">
+
+                    <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=2070&auto=format&fit=crop">
+
+                    <div class="game-info">
+
+                        <h3>Sniper Elite</h3>
+
+                        <p>FPS Tactical</p>
+
+                        <div class="game-bottom">
+
+                            <span class="price">$55</span>
+
+                            <div class="rating">⭐ 4.8</div>
+
+                        </div>
+
+                        <div class="favorite-icon">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+
+                        <button class="add-cart-btn">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/gamse.js"></script>
+
+</body>
+
+</html>

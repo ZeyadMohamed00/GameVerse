@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameVerse</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="container nav-container">
+
+            <h1 class="logo">
+                Game<span>Verse</span>
+            </h1>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gamse.html">Games</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="Tournaments.html">Tournaments</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+<div class="nav-icons">
+<i class="fa-solid fa-moon" id="theme-btn"></i>
+    <i class="fa-solid fa-bars" id="menu-btn"></i>
+
+<i class="fa-solid fa-magnifying-glass"
+   id="search-btn"></i>
+<div class="cart-icon">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart-count">0</span>
+</div>
+<i class="fa-solid fa-user"
+   id="profile-btn"></i>
+</div>
+
+        </div>
+
+    </header>
+<!-- ================= SEARCH POPUP ================= -->
+
+<div class="search-popup">
+
+    <input type="text"
+        id="search-input"
+        placeholder="Search Games...">
+
+</div>
+<!-- ================= PROFILE POPUP ================= -->
+
+<div class="profile-popup">
+
+    <div class="profile-box">
+
+        <span id="close-profile">
+            ✖
+        </span>
+
+        <h2>GameVerse Login</h2>
+
+        <input type="text"
+            id="username"
+            placeholder="Enter Username">
+
+        <input type="password"
+            id="password"
+            placeholder="Enter Password">
+
+        <button id="login-btn">
+            Login
+        </button>
+
+    </div>
+
+</div>   
+<!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <div class="hero-text">
+
+                <h2>ENTER THE WORLD OF</h2>
+
+                <h1>ULTIMATE GAMING</h1>
+
+                <p>
+                    Discover trending games, tournaments,
+                    live streams, and the biggest gaming community.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="gamse.html" class="btn primary-btn">
+                        Explore Games
+                    </a>
+
+                    <a href="https://www.youtube.com/embed/gG22XNhtnoY" class="btn secondary-btn">
+                        Watch Trailer
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+ <!-- ================= TRENDING GAMES ================= -->
+
+<section class="games">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Trending Games</h2>
+            <p>Most played games this week</p>
+        </div>
+
+        <div class="games-container">
+ <!-- SEARCH BAR -->
+
+<div class="search-box">
+
+    <input type="text"
+        id="search-input"
+        placeholder="Search Games...">
+
+</div>
+            <!-- CARD 1 -->
+
+<div class="game-card" data-name="cyber legends">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071&auto=format&fit=crop"
+                    alt="Game Image">
+
+                <div class="game-info">
+
+                    <h3>Cyber Legends</h3>
+
+                    <p>Action RPG</p>
+
+                    <div class="rating">
+                        ⭐ 4.9
+                    </div>
+<button class="add-cart-btn">Add to Cart</button>
+                </div>
+<div class="favorite-icon">
+    <i class="fa-regular fa-heart"></i>
+</div>
+            </div>
+
+            <!-- CARD 2 -->
+
+<div class="game-card" data-name="war zone x">
+                <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?q=80&w=2070&auto=format&fit=crop"
+                    alt="Game Image">
+
+                <div class="game-info">
+
+                    <h3>War Zone X</h3>
+
+                    <p>Battle Royale</p>
+
+                    <div class="rating">
+                        ⭐ 4.8
+                    </div>
+<button class="add-cart-btn">Add to Cart</button>
+                </div>
+<div class="favorite-icon">
+    <i class="fa-regular fa-heart"></i>
+</div>
+            </div>
+
+            <!-- CARD 3 -->
+
+<div class="game-card" data-name="speed hunters">
+                <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?q=80&w=1974&auto=format&fit=crop"
+                    alt="Game Image">
+
+                <div class="game-info">
+
+                    <h3>Speed Hunters</h3>
+
+                    <p>Racing Game</p>
+
+                    <div class="rating">
+                        ⭐ 4.7
+                    </div>
+
+<div class="favorite-icon">
+    <i class="fa-regular fa-heart"></i>
+                </div>
+<button class="add-cart-btn">Add to Cart</button>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+<!-- ================= FEATURES SECTION ================= -->
+
+<section class="features">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Why Choose GameVerse</h2>
+            <p>Everything a gamer needs in one place</p>
+        </div>
+
+        <div class="features-container">
+
+            <!-- FEATURE 1 -->
+
+            <div class="feature-box">
+
+                <i class="fa-solid fa-trophy"></i>
+
+                <h3>Daily Tournaments</h3>
+
+                <p>
+                    Join exciting gaming tournaments
+                    and compete with players worldwide.
+                </p>
+
+            </div>
+
+            <!-- FEATURE 2 -->
+
+            <div class="feature-box">
+
+                <i class="fa-solid fa-gamepad"></i>
+
+                <h3>1000+ Games</h3>
+
+                <p>
+                    Explore action, racing, FPS,
+                    adventure, and survival games.
+                </p>
+
+            </div>
+
+            <!-- FEATURE 3 -->
+
+            <div class="feature-box">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3>Gaming Community</h3>
+
+                <p>
+                    Connect with gamers,
+                    streamers, and esports teams.
+                </p>
+
+            </div>
+
+            <!-- FEATURE 4 -->
+
+            <div class="feature-box">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>24/7 Support</h3>
+
+                <p>
+                    Fast and professional support
+                    for all gamers anytime.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section> 
+<!-- ================= TOURNAMENT SECTION ================= -->
+
+<section class="tournament">
+
+    <div class="container tournament-container">
+
+        <!-- LEFT SIDE -->
+
+        <div class="tournament-text">
+
+            <h2>Global Esports Championship</h2>
+
+            <p>
+                Compete against the best players around the world
+                in the biggest gaming tournament of the year.
+            </p>
+
+            <!-- COUNTDOWN -->
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <h3>12</h3>
+                    <span>Days</span>
+                </div>
+
+                <div class="time-box">
+                    <h3>08</h3>
+                    <span>Hours</span>
+                </div>
+
+                <div class="time-box">
+                    <h3>45</h3>
+                    <span>Minutes</span>
+                </div>
+
+                <div class="time-box">
+                    <h3>20</h3>
+                    <span>Seconds</span>
+                </div>
+
+            </div>
+
+            <a href="https://www.faceit.com/" class="join-btn">
+                Join Tournament
+            </a>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="tournament-image">
+
+            <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?q=80&w=2070&auto=format&fit=crop"
+                alt="Tournament">
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="js/app.js"></script> 
+<script src="js/search.js"></script>
+
+</body>
+
+</html>
